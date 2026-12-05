@@ -17,7 +17,7 @@ const SearchResult = ({data}) => {
                <p className={styles.desdiv}>{food.description}</p>
                <p className={styles.price}>$ {food.price}</p> 
                <div className={styles.but}> 
-               <button className={styles.button}  onClick={() => addToCart(food)}>Add to Cart</button>
+              <button className={styles.button}>Add to Cart</button>
     </div>
     </div>
     <div className={styles.imageWrapper}>
