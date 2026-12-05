@@ -1,6 +1,5 @@
 import React from 'react';
 import styles from './SearchResult.module.css';
-import { BASE_URL } from '../../App';
 
 const SearchResult = ({data}) => {
 
@@ -18,11 +17,11 @@ const SearchResult = ({data}) => {
                <p className={styles.desdiv}>{food.description}</p>
                <p className={styles.price}>$ {food.price}</p> 
                <div className={styles.but}> 
-               <button className={styles.button}  onClick={() => addToCart(item)}>Add to Cart</button>
+               <button className={styles.button}  onClick={() => addToCart(food)}>Add to Cart</button>
     </div>
     </div>
     <div className={styles.imageWrapper}>
-                <img src={BASE_URL + food.image} alt={food.name} className={styles.image}/>
+                <img src={import.meta.env.BASE_URL + food.image.replace(/^\//, '')} alt={food.name} className={styles.image} />
             </div> 
               </div>
               </div> 
